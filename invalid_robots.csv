@@ -1,0 +1,428 @@
+https://bflcareers.peoplestrong.com/robots.txt,404
+https://jobs.johnsoncontrols.com,emptyxmls
+https://jobs.johnsoncontrols.com/sitemap.xml,404
+https://bflcareers.peoplestrong.com/sitemap.xml,404
+https://wpp.careersitecloud.com,emptyxmls
+https://jobs.michelin.in,emptyxmls
+https://wpp.careersitecloud.com/sitemap.xml,502
+https://jobs.michelin.in/sitemap.xml,404
+https://careers.cbre.com/robots.txt,202
+https://careers.aramco.com,emptyxmls
+https://joinus.saint-gobain.com/robots.txt,403
+https://careers.cbre.com/sitemap.xml,202
+https://joinus.saint-gobain.com/sitemap.xml,403
+https://jobs.syngenta.com,emptyxmls
+https://jobs.syngenta.com/sitemap.xml,403
+https://jobs.lever.co/robots.txt,404
+https://careers.lifetime.com/robots.txt,404
+https://careers.lifetime.com/sitemap.xml,403
+https://fwww.levistrauss.com/robots.txt,"HTTPSConnectionPool(host='fwww.levistrauss.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37da9c0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.arubanetworks.com/robots.txt,403
+https://jobs.lever.co/sitemap.xml,404
+https://www.arubanetworks.com/sitemap.xml,403
+https://hr.web.baylor.edu,emptyxmls
+https://www.tommybahama.com,emptyxmls
+https://hr.web.baylor.edu/sitemap.xml,403
+https://www.qsc.com,emptyxmls
+https://www.qsc.com/sitemap.xml,404
+https://careers.adtalem.com,emptyxmls
+https://careers.adtalem.com/sitemap.xml,403
+https://ehac.fa.us6.oraclecloud.com/robots.txt,404
+https://www.providence.org,emptyxmls
+https://www.providence.org/sitemap.xml,403
+https://ehac.fa.us6.oraclecloud.com/sitemap.xml,404
+https://fieldjobs-hallmark.greatjob.net/robots.txt,404
+https://fieldjobs-hallmark.greatjob.net/sitemap.xml,404
+https://workforindiana.in.gov/robots.txt,403
+https://www.coroflot.com,emptyxmls
+https://workforindiana.in.gov/sitemap.xml,403
+https://fpressdns.com/robots.txt,"HTTPSConnectionPool(host='fpressdns.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37db4d0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.coroflot.com/sitemap.xml,404
+https://www.washington.edu,emptyxmls
+https://www.1stdibs.com,emptyxmls
+https://www.1stdibs.com/sitemap.xml,404
+https://www.ups.com/robots.txt,"HTTPSConnectionPool(host='www.ups.com', port=443): Read timed out. (read timeout=10)"
+https://fuberflip.com/robots.txt,"HTTPSConnectionPool(host='fuberflip.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37dbef0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.washington.edu/sitemap.xml,404
+https://www.repco.co.nz/robots.txt,403
+https://www.deckers.com,emptyxmls
+https://www.repco.co.nz/sitemap.xml,403
+https://www.deckers.com/sitemap.xml,406
+https://rategain.com,emptyxmls
+https://a16z.com/robots.txt,404
+https://rategain.com/sitemap.xml,403
+https://www.tjx.com/robots.txt,403
+https://a16z.com/sitemap.xml,404
+https://tonyrobbins.com,emptyxmls
+https://www.tjx.com/sitemap.xml,403
+https://www.lyrahealth.com,emptyxmls
+https://www.lyrahealth.com/sitemap.xml,403
+https://www.theknot.com/robots.txt,403
+https://tonyrobbins.com/sitemap.xml,403
+https://fexabeam.com/robots.txt,"HTTPSConnectionPool(host='fexabeam.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37d9c40>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.pitneybowes.com/robots.txt,404
+https://www.theknot.com/sitemap.xml,404
+https://fservicenow.com/robots.txt,"HTTPSConnectionPool(host='fservicenow.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37dae40>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://fspringernature.com/robots.txt,"HTTPSConnectionPool(host='fspringernature.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37d8770>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.digitalriver.com/robots.txt,403
+https://www.pitneybowes.com/sitemap.xml,404
+https://www.digitalriver.com/sitemap.xml,403
+https://www.omron.com/robots.txt,403
+https://www.usda.gov/robots.txt,"HTTPSConnectionPool(host='www.usda.gov', port=443): Read timed out. (read timeout=10)"
+https://www.experian.com,emptyxmls
+https://www.illumina.com,emptyxmls
+https://www.experian.com/sitemap.xml,404
+https://www.omron.com/sitemap.xml,403
+https://www.illumina.com/sitemap.xml,404
+https://www.fujitsu.com,emptyxmls
+https://www.xerox.com,emptyxmls
+https://www.usamedicalstaff.com/robots.txt,"HTTPSConnectionPool(host='www.usamedicalstaff.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+https://www.fujitsu.com/sitemap.xml,403
+https://www.xerox.com/sitemap.xml,404
+https://www.adecco.co.in/robots.txt,404
+https://www.adecco.co.in/robots.txt,404
+https://wbd.com,emptyxmls
+https://wbd.com/sitemap.xml,400
+https://www.adecco.co.in/sitemap.xml,404
+https://www.adecco.co.in/sitemap.xml,404
+https://www.smartrecruiterscareers.com,emptyxmls
+https://www.smartrecruiterscareers.com/sitemap.xml,403
+https://eclinicalsol.bamboohr.com,emptyxmls
+https://www.spacex.com/robots.txt,404
+https://eclinicalsol.bamboohr.com/sitemap.xml,404
+https://careers-aspirant.icims.com/robots.txt,404
+https://www.weareams.com/robots.txt,404
+https://www.spacex.com/sitemap.xml,404
+https://careers-aspirant.icims.com/sitemap.xml,404
+https://aa046.taleo.net/robots.txt,"HTTPSConnectionPool(host='aa046.taleo.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37d9370>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://jobsindia.deloitte.com/robots.txt,"HTTPSConnectionPool(host='jobsindia.deloitte.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37db7d0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.weareams.com/sitemap.xml,403
+https://jobs.hexaware.com/robots.txt,404
+https://www.modis.com/robots.txt,404
+https://jobs.hexaware.com/sitemap.xml,404
+https://www.experiencedcareers.pwc.co.uk/robots.txt,"HTTPSConnectionPool(host='www.experiencedcareers.pwc.co.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37db1d0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.modis.com/sitemap.xml,404
+https://hcbt.fa.em2.oraclecloud.com/robots.txt,404
+https://in.bebee.com,emptyxmls
+https://in.bebee.com/sitemap.xml,404
+https://fwww.kelvinpowerstructures.co.uk/robots.txt,"HTTPSConnectionPool(host='fwww.kelvinpowerstructures.co.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37d8830>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://fwww.kelvinpowerstructures.co.uk/robots.txt,"HTTPSConnectionPool(host='fwww.kelvinpowerstructures.co.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37db380>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://hcbt.fa.em2.oraclecloud.com/sitemap.xml,404
+https://careers.arup.com,emptyxmls
+https://careers.arup.com,emptyxmls
+https://careers.promedicaseniorcare.org/robots.txt,"HTTPSConnectionPool(host='careers.promedicaseniorcare.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f98d5453c80>, 'Connection to careers.promedicaseniorcare.org timed out. (connect timeout=10)'))"
+https://www.rgfstaffing/robots.txt,"HTTPSConnectionPool(host='www.rgfstaffing', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98d54634d0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.arup.com/sitemap.xml,404
+https://careers.arup.com/sitemap.xml,404
+https://rtiint.referrals.selectminds.com/robots.txt,"HTTPSConnectionPool(host='rtiint.referrals.selectminds.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37dbbf0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://rtiint.referrals.selectminds.com/robots.txt,"HTTPSConnectionPool(host='rtiint.referrals.selectminds.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98d5463b60>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://fcareers.wissen.com/robots.txt,"HTTPSConnectionPool(host='fcareers.wissen.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37db6b0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.amazon.jobs,emptyxmls
+https://www.amazon.jobs/sitemap.xml,404
+https://jobs.ubs.com/robots.txt,404
+https://jobs.ubs.com/sitemap.xml,404
+https://krb-sjobs.brassring.com/robots.txt,404
+https://careers.vmware.com/robots.txt,"HTTPSConnectionPool(host='careers.vmware.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f98f37dab40>, 'Connection to careers.vmware.com timed out. (connect timeout=10)'))"
+https://krb-sjobs.brassring.com/sitemap.xml,404
+https://stack_overflow.com/robots.txt,"HTTPSConnectionPool(host='stack_overflow.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37d8740>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.jobsataramco.eu/robots.txt,"HTTPSConnectionPool(host='careers.jobsataramco.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37d9a30>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.jobsataramco.eu/robots.txt,"HTTPSConnectionPool(host='careers.jobsataramco.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37dbda0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://en.jobs.sanofi.com/robots.txt,"HTTPSConnectionPool(host='en.jobs.sanofi.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37da6c0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.qatarairways.com/robots.txt,"('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+https://www.tesla.com/robots.txt,"HTTPSConnectionPool(host='www.tesla.com', port=443): Read timed out. (read timeout=10)"
+https://www.mooresingapore.com/robots.txt,404
+https://www.mooresingapore.com/sitemap.xml,403
+https://fcareers.lupin.com/robots.txt,"HTTPSConnectionPool(host='fcareers.lupin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37dae40>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.linkedin.com,emptyxmls
+https://www.linkedin.com/sitemap.xml,404
+https://jobs.2coms.com/robots.txt,"HTTPSConnectionPool(host='jobs.2coms.com', port=443): Read timed out. (read timeout=10)"
+https://careersearch.ihg.com/robots.txt,403
+https://careersearch.ihg.com/sitemap.xml,403
+https://fcareers.integra.co.in/robots.txt,"HTTPSConnectionPool(host='fcareers.integra.co.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37dae70>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.ing.com,emptyxmls
+https://www.ing.com/sitemap.xml,404
+https://f/robots.txt,"HTTPSConnectionPool(host='f', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37da6f0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))"
+https://www.indiaagronet.com/robots.txt,404
+https://www.indiaagronet.com/sitemap.xml,404
+https://www.emiratesgroupcareers.com/robots.txt,404
+https://www.emiratesgroupcareers.com/sitemap.xml,404
+https://www.honda.com/robots.txt,403
+https://www.honda.com/sitemap.xml,403
+https://career4.successfactors.com,emptyxmls
+https://career4.successfactors.com/sitemap.xml,404
+https://jobs.hcr-manorcare.com/robots.txt,"HTTPSConnectionPool(host='careers.promedicaseniorcare.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f98f37d9d30>, 'Connection to careers.promedicaseniorcare.org timed out. (connect timeout=10)'))"
+https://jobs.hcr-manorcare.com/robots.txt,"HTTPSConnectionPool(host='careers.promedicaseniorcare.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f98f37ec6b0>, 'Connection to careers.promedicaseniorcare.org timed out. (connect timeout=10)'))"
+https://fwww.goldwindinternational.com/robots.txt,"HTTPSConnectionPool(host='fwww.goldwindinternational.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f37ec8f0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://globalcareers-goldmansachs.icims.com/robots.txt,404
+https://globalcareers-goldmansachs.icims.com/sitemap.xml,404
+https://fritolayemployment.com,emptyxmls
+https://fritolayemployment.com/sitemap.xml,403
+https://india.fidelity.com/robots.txt,404
+https://india.fidelity.com/sitemap.xml,404
+https://eygbl.referrals.selectminds.com/robots.txt,"HTTPSConnectionPool(host='eygbl.referrals.selectminds.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98d56fa360>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://comcast.jibeapply.com/robots.txt,"HTTPSConnectionPool(host='comcast.jibeapply.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f39ffa70>: Failed to establish a new connection: [Errno -5] No address associated with hostname'))"
+https://fcareers.changepond.com/robots.txt,"HTTPSConnectionPool(host='www.fcareers.changepond.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(CertificateError(""hostname 'www.fcareers.changepond.com' doesn't match either of 'changepond.com', '*.changepond.com'"")))"
+https://www.cae.com/robots.txt,404
+https://www.cae.com/sitemap.xml,403
+https://sjobs.brassring.com/robots.txt,404
+https://sjobs.brassring.com/sitemap.xml,404
+https://www.bestbuy-jobs.com/robots.txt,"HTTPSConnectionPool(host='www.bestbuy-jobs.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f98f39ffe90>, 'Connection to www.bestbuy-jobs.com timed out. (connect timeout=10)'))"
+https://fcareers.bajajallianz.com/robots.txt,"HTTPSConnectionPool(host='fcareers.bajajallianz.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98d5462d50>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://apollo.taleo.net/robots.txt,"HTTPSConnectionPool(host='apollo.taleo.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98d5462060>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://valero.taleo.net/robots.txt,"HTTPConnectionPool(host='localhost', port=59539): Read timed out. (read timeout=120)"
+https://anthemcareers.ttcportals.com/robots.txt,403
+https://sjobs.brassring.com/robots.txt,404
+https://anthemcareers.ttcportals.com/sitemap.xml,403
+https://sjobs.brassring.com/sitemap.xml,404
+https://www.amazon.jobs,emptyxmls
+https://www.amazon.jobs/sitemap.xml,404
+https://careers.adityabirla.com/robots.txt,404
+https://www.adeccousa.com/robots.txt,404
+https://careers.adityabirla.com/sitemap.xml,406
+https://www.adeccousa.com/sitemap.xml,404
+https://careers.abbvie.com,emptyxmls
+https://ocbc.taleo.net/robots.txt,"HTTPConnectionPool(host='localhost', port=59469): Read timed out. (read timeout=120)"
+https://careers.abbvie.com/sitemap.xml,403
+https://careers.belmond.com/robots.txt,403
+https://aristocrat.wd3.myworkdayjobs.com,emptyxmls
+https://wd5.myworkdaysite.com/robots.txt,422
+https://aristocrat.wd3.myworkdayjobs.com/sitemap.xml,404
+https://www.kforce.com,emptyxmls
+https://wd5.myworkdaysite.com/sitemap.xml,500
+https://www.ancestry.com,emptyxmls
+https://www.ancestry.com/sitemap.xml,403
+https://www.buffalo.edu,emptyxmls
+https://www.buffalo.edu/sitemap.xml,404
+https://www.kforce.com/sitemap.xml,404
+https://relativity.com,emptyxmls
+https://www.kpmguscareers.com,emptyxmls
+https://careers.belmond.com/sitemap.xml,403
+https://www.kpmguscareers.com/sitemap.xml,403
+https://drexel.edu,emptyxmls
+https://careers.barnesandnoble.com,emptyxmls
+https://careers.barnesandnoble.com/sitemap.xml,403
+https://drexel.edu/sitemap.xml,404
+https://careers.leidos.com/robots.txt,403
+hhttps://careers.leidos.com/sitemap.xml,No connection adapters were found for 'hhttps://careers.leidos.com/sitemap.xml'
+https://careers.anaplan.com/robots.txt,404
+https://www.telusinternational.com/robots.txt,404
+https://careers.anaplan.com/sitemap.xml,404
+https://www.careerviet.com/robots.txt,"HTTPSConnectionPool(host='www.careerviet.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f98f3826f00>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.telusinternational.com/sitemap.xml,403
+https://bflcareers.peoplestrong.com/robots.txt,404
+https://jobs.johnsoncontrols.com,emptyxmls
+https://jobs.johnsoncontrols.com/sitemap.xml,404
+https://wpp.careersitecloud.com,emptyxmls
+https://jobs.michelin.in,emptyxmls
+https://bflcareers.peoplestrong.com/sitemap.xml,404
+https://wpp.careersitecloud.com/sitemap.xml,502
+https://jobs.michelin.in/sitemap.xml,404
+https://careers.cbre.com/robots.txt,202
+https://careers.aramco.com,emptyxmls
+https://careers.cbre.com/sitemap.xml,202
+https://joinus.saint-gobain.com/robots.txt,403
+https://jobs.syngenta.com,emptyxmls
+https://jobs.syngenta.com/sitemap.xml,403
+https://jobs.lever.co/robots.txt,404
+https://joinus.saint-gobain.com/sitemap.xml,403
+https://careers.lifetime.com/robots.txt,404
+https://fwww.levistrauss.com/robots.txt,"HTTPSConnectionPool(host='fwww.levistrauss.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5af00>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://jobs.lever.co/sitemap.xml,404
+https://hr.web.baylor.edu,emptyxmls
+https://hr.web.baylor.edu/sitemap.xml,403
+https://careers.lifetime.com/sitemap.xml,403
+https://www.arubanetworks.com/robots.txt,403
+https://www.tommybahama.com,emptyxmls
+https://www.qsc.com,emptyxmls
+https://www.qsc.com/sitemap.xml,404
+https://careers.adtalem.com,emptyxmls
+https://careers.adtalem.com/sitemap.xml,403
+https://ehac.fa.us6.oraclecloud.com/robots.txt,404
+https://ehac.fa.us6.oraclecloud.com/sitemap.xml,404
+https://www.providence.org,emptyxmls
+https://fieldjobs-hallmark.greatjob.net/robots.txt,404
+https://www.providence.org/sitemap.xml,403
+https://fieldjobs-hallmark.greatjob.net/sitemap.xml,404
+https://workforindiana.in.gov/robots.txt,403
+https://www.ups.com/robots.txt,"HTTPSConnectionPool(host='www.ups.com', port=443): Read timed out. (read timeout=10)"
+https://workforindiana.in.gov/sitemap.xml,403
+https://fpressdns.com/robots.txt,"HTTPSConnectionPool(host='fpressdns.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5aba0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.coroflot.com,emptyxmls
+https://www.washington.edu,emptyxmls
+https://www.coroflot.com/sitemap.xml,404
+https://www.washington.edu/sitemap.xml,404
+https://www.1stdibs.com,emptyxmls
+https://www.1stdibs.com/sitemap.xml,404
+https://fuberflip.com/robots.txt,"HTTPSConnectionPool(host='fuberflip.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea59820>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.repco.co.nz/robots.txt,403
+https://www.deckers.com,emptyxmls
+https://www.deckers.com/sitemap.xml,406
+https://www.repco.co.nz/sitemap.xml,403
+https://rategain.com,emptyxmls
+https://rategain.com/sitemap.xml,403
+https://tonyrobbins.com,emptyxmls
+https://a16z.com/robots.txt,404
+https://a16z.com/sitemap.xml,404
+https://tonyrobbins.com/sitemap.xml,403
+https://www.lyrahealth.com,emptyxmls
+https://www.lyrahealth.com/sitemap.xml,403
+https://www.tjx.com/robots.txt,403
+https://www.tjx.com/sitemap.xml,403
+https://www.usda.gov/robots.txt,"HTTPSConnectionPool(host='www.usda.gov', port=443): Read timed out. (read timeout=10)"
+https://fexabeam.com/robots.txt,"HTTPSConnectionPool(host='fexabeam.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5ab70>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.pitneybowes.com/robots.txt,404
+https://www.theknot.com/robots.txt,403
+https://www.theknot.com/sitemap.xml,404
+https://fservicenow.com/robots.txt,"HTTPSConnectionPool(host='fservicenow.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea596a0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://fspringernature.com/robots.txt,"HTTPSConnectionPool(host='fspringernature.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea583b0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.pitneybowes.com/sitemap.xml,404
+https://www.experian.com,emptyxmls
+https://www.experian.com/sitemap.xml,404
+https://www.digitalriver.com/robots.txt,403
+https://www.omron.com/robots.txt,403
+https://www.digitalriver.com/sitemap.xml,403
+https://www.illumina.com,emptyxmls
+https://www.illumina.com/sitemap.xml,404
+https://www.xerox.com,emptyxmls
+https://www.omron.com/sitemap.xml,403
+https://www.usamedicalstaff.com/robots.txt,"HTTPSConnectionPool(host='www.usamedicalstaff.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+https://www.fujitsu.com,emptyxmls
+https://www.fujitsu.com/sitemap.xml,403
+https://www.adecco.co.in/robots.txt,"HTTPSConnectionPool(host='www.adecco.co.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec83770>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://wbd.com/robots.txt,"HTTPSConnectionPool(host='wbd.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea58710>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.smartrecruiterscareers.com/robots.txt,"HTTPSConnectionPool(host='www.smartrecruiterscareers.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5b140>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.spacex.com/robots.txt,"HTTPSConnectionPool(host='www.spacex.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06e7f20>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://eclinicalsol.bamboohr.com/robots.txt,"HTTPSConnectionPool(host='eclinicalsol.bamboohr.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6ea20>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://careers-aspirant.icims.com/robots.txt,"HTTPSConnectionPool(host='careers-aspirant.icims.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6eab0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.adecco.co.in/robots.txt,404
+https://www.adecco.co.in/sitemap.xml,"HTTPSConnectionPool(host='www.adecco.co.in', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5bb30>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.weareams.com/robots.txt,404
+https://www.weareams.com/sitemap.xml,"Message: unknown error: net::ERR_ADDRESS_UNREACHABLE
+  (Session info: chrome=131.0.6778.69)
+Stacktrace:
+#0 0x55d0d27361fa <unknown>
+#1 0x55d0d2246810 <unknown>
+#2 0x55d0d223ea24 <unknown>
+#3 0x55d0d222edb9 <unknown>
+#4 0x55d0d2230ac4 <unknown>
+#5 0x55d0d222f06d <unknown>
+#6 0x55d0d222e8cf <unknown>
+#7 0x55d0d222e7c2 <unknown>
+#8 0x55d0d222c7e6 <unknown>
+#9 0x55d0d222ce5a <unknown>
+#10 0x55d0d2249139 <unknown>
+#11 0x55d0d22d8c55 <unknown>
+#12 0x55d0d22b9582 <unknown>
+#13 0x55d0d22d8007 <unknown>
+#14 0x55d0d22b9323 <unknown>
+#15 0x55d0d2287de0 <unknown>
+#16 0x55d0d2288dbe <unknown>
+#17 0x55d0d270212b <unknown>
+#18 0x55d0d27060c7 <unknown>
+#19 0x55d0d26ef6cc <unknown>
+#20 0x55d0d2706c47 <unknown>
+#21 0x55d0d26d467f <unknown>
+#22 0x55d0d2725288 <unknown>
+#23 0x55d0d2725450 <unknown>
+#24 0x55d0d2735076 <unknown>
+#25 0x7fa2bd182609 start_thread
+"
+https://aa046.taleo.net/robots.txt,"HTTPSConnectionPool(host='aa046.taleo.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f4f80>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://jobsindia.deloitte.com/robots.txt,"HTTPSConnectionPool(host='jobsindia.deloitte.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f65d0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://jobs.hexaware.com/robots.txt,"HTTPSConnectionPool(host='jobs.hexaware.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f6240>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.modis.com/robots.txt,"HTTPSConnectionPool(host='www.modis.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec83740>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.experiencedcareers.pwc.co.uk/robots.txt,"HTTPSConnectionPool(host='www.experiencedcareers.pwc.co.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6ea50>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://hcbt.fa.em2.oraclecloud.com/robots.txt,"HTTPSConnectionPool(host='hcbt.fa.em2.oraclecloud.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6e990>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://in.bebee.com/robots.txt,"HTTPSConnectionPool(host='in.bebee.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6e870>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://fwww.kelvinpowerstructures.co.uk/robots.txt,"HTTPSConnectionPool(host='fwww.kelvinpowerstructures.co.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec83b00>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://fwww.kelvinpowerstructures.co.uk/robots.txt,"HTTPSConnectionPool(host='fwww.kelvinpowerstructures.co.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec839e0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.arup.com/robots.txt,"HTTPSConnectionPool(host='careers.arup.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec83dd0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://careers.arup.com/robots.txt,"HTTPSConnectionPool(host='careers.arup.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea58530>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://www.rgfstaffing/robots.txt,"HTTPSConnectionPool(host='www.rgfstaffing', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5b830>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://rtiint.referrals.selectminds.com/robots.txt,"HTTPSConnectionPool(host='rtiint.referrals.selectminds.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea59250>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://rtiint.referrals.selectminds.com/robots.txt,"HTTPSConnectionPool(host='rtiint.referrals.selectminds.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5b440>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.amazon.jobs/robots.txt,"HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5b230>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://fcareers.wissen.com/robots.txt,"HTTPSConnectionPool(host='fcareers.wissen.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea58d10>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.promedicaseniorcare.org/robots.txt,"HTTPSConnectionPool(host='careers.promedicaseniorcare.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f67eea5bda0>, 'Connection to careers.promedicaseniorcare.org timed out. (connect timeout=10)'))"
+https://www.arubanetworks.com/sitemap.xml,403
+https://valero.taleo.net/robots.txt,404
+https://valero.taleo.net/sitemap.xml,"HTTPSConnectionPool(host='valero.taleo.net', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f5250>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://krb-sjobs.brassring.com/robots.txt,"HTTPSConnectionPool(host='krb-sjobs.brassring.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6d8e0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.tesla.com/robots.txt,"HTTPSConnectionPool(host='www.tesla.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec83e30>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://stack_overflow.com/robots.txt,"HTTPSConnectionPool(host='stack_overflow.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f6060>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://jobs.ubs.com/robots.txt,404
+https://jobs.ubs.com/sitemap.xml,"HTTPSConnectionPool(host='jobs.ubs.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d2260ef0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://careers.jobsataramco.eu/robots.txt,"HTTPSConnectionPool(host='careers.jobsataramco.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f4b00>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.jobsataramco.eu/robots.txt,"HTTPSConnectionPool(host='careers.jobsataramco.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea59a30>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://careers.qatarairways.com/robots.txt,"HTTPSConnectionPool(host='careers.qatarairways.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea598e0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://ocbc.taleo.net/robots.txt,"HTTPSConnectionPool(host='ocbc.taleo.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea596d0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://en.jobs.sanofi.com/robots.txt,"HTTPSConnectionPool(host='en.jobs.sanofi.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f5220>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://fcareers.lupin.com/robots.txt,"HTTPSConnectionPool(host='fcareers.lupin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f5ca0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.mooresingapore.com/robots.txt,"HTTPSConnectionPool(host='www.mooresingapore.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06e7650>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.linkedin.com/robots.txt,"HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea586b0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://careersearch.ihg.com/robots.txt,"HTTPSConnectionPool(host='careersearch.ihg.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d2263ec0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://jobs.2coms.com/robots.txt,"HTTPSConnectionPool(host='jobs.2coms.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea58f20>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://www.ing.com/robots.txt,"HTTPSConnectionPool(host='www.ing.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d1ba7aa0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://f/robots.txt,"HTTPSConnectionPool(host='f', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06e7710>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))"
+https://fcareers.integra.co.in/robots.txt,"HTTPSConnectionPool(host='fcareers.integra.co.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f5040>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.emiratesgroupcareers.com/robots.txt,"HTTPSConnectionPool(host='www.emiratesgroupcareers.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f68d0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.honda.com/robots.txt,"HTTPSConnectionPool(host='www.honda.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6c4a0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://career4.successfactors.com/robots.txt,"HTTPSConnectionPool(host='career4.successfactors.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d1ba7aa0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.indiaagronet.com/robots.txt,"HTTPSConnectionPool(host='www.indiaagronet.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06e7680>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://jobs.hcr-manorcare.com/robots.txt,"HTTPSConnectionPool(host='jobs.hcr-manorcare.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5b9b0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://jobs.hcr-manorcare.com/robots.txt,"HTTPSConnectionPool(host='jobs.hcr-manorcare.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f79b0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://globalcareers-goldmansachs.icims.com/robots.txt,"HTTPSConnectionPool(host='globalcareers-goldmansachs.icims.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6f830>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://fritolayemployment.com/robots.txt,"HTTPSConnectionPool(host='fritolayemployment.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6e5a0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://india.fidelity.com/robots.txt,"HTTPSConnectionPool(host='india.fidelity.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d2aa1490>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://fwww.goldwindinternational.com/robots.txt,"HTTPSConnectionPool(host='fwww.goldwindinternational.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea59a90>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://comcast.jibeapply.com/robots.txt,"HTTPSConnectionPool(host='comcast.jibeapply.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5be00>: Failed to establish a new connection: [Errno -5] No address associated with hostname'))"
+https://eygbl.referrals.selectminds.com/robots.txt,"HTTPSConnectionPool(host='eygbl.referrals.selectminds.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5a060>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.cae.com/robots.txt,"HTTPSConnectionPool(host='www.cae.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5a090>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://sjobs.brassring.com/robots.txt,"HTTPSConnectionPool(host='sjobs.brassring.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f6e70>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://fcareers.changepond.com/robots.txt,"HTTPSConnectionPool(host='fcareers.changepond.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5abd0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.bestbuy-jobs.com/robots.txt,"HTTPSConnectionPool(host='www.bestbuy-jobs.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d1ba7aa0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://fcareers.bajajallianz.com/robots.txt,"HTTPSConnectionPool(host='fcareers.bajajallianz.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6c350>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://anthemcareers.ttcportals.com/robots.txt,"HTTPSConnectionPool(host='anthemcareers.ttcportals.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6f080>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://apollo.taleo.net/robots.txt,"HTTPSConnectionPool(host='apollo.taleo.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6da00>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://sjobs.brassring.com/robots.txt,"HTTPSConnectionPool(host='sjobs.brassring.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6d760>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.amazon.jobs/robots.txt,"HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f6ba0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://careers.adityabirla.com/robots.txt,"HTTPSConnectionPool(host='careers.adityabirla.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f5a90>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://careers.abbvie.com,emptyxmls
+https://www.adeccousa.com/robots.txt,404
+https://careers.belmond.com/robots.txt,"HTTPSConnectionPool(host='careers.belmond.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6f8c0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://aristocrat.wd3.myworkdayjobs.com/robots.txt,"HTTPSConnectionPool(host='aristocrat.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f68a0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://wd5.myworkdaysite.com/robots.txt,"HTTPSConnectionPool(host='wd5.myworkdaysite.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eec83e30>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://careers.vmware.com/robots.txt,"HTTPSConnectionPool(host='careers.vmware.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f67eea5b2c0>, 'Connection to careers.vmware.com timed out. (connect timeout=10)'))"
+https://www.ancestry.com/robots.txt,"HTTPSConnectionPool(host='www.ancestry.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6e330>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.kforce.com/robots.txt,"HTTPSConnectionPool(host='www.kforce.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea59400>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.kpmguscareers.com/robots.txt,"HTTPSConnectionPool(host='www.kpmguscareers.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6e480>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://relativity.com/robots.txt,"HTTPSConnectionPool(host='relativity.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f7110>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://drexel.edu/robots.txt,"HTTPSConnectionPool(host='drexel.edu', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67d06f5f40>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.buffalo.edu/robots.txt,"HTTPSConnectionPool(host='www.buffalo.edu', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6f470>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+https://careers.barnesandnoble.com/robots.txt,"HTTPSConnectionPool(host='careers.barnesandnoble.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5bd70>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://careers.anaplan.com/robots.txt,"HTTPSConnectionPool(host='careers.anaplan.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5aed0>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://careers.leidos.com/robots.txt,"HTTPSConnectionPool(host='careers.leidos.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea5bf50>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.telusinternational.com/robots.txt,"HTTPSConnectionPool(host='www.telusinternational.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6eb10>: Failed to establish a new connection: [Errno 113] No route to host'))"
+https://www.careerviet.com/robots.txt,"HTTPSConnectionPool(host='www.careerviet.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f67eea6cbc0>: Failed to establish a new connection: [Errno -2] Name or service not known'))"
+https://www.adeccousa.com/sitemap.xml,404
+https://bflcareers.peoplestrong.com/robots.txt,404
+https://jobs.johnsoncontrols.com,emptyxmls
+https://jobs.johnsoncontrols.com/sitemap.xml,404
+https://bflcareers.peoplestrong.com/sitemap.xml,404
+https://jobs.michelin.in,emptyxmls
+https://wpp.careersitecloud.com,emptyxmls
+https://jobs.michelin.in/sitemap.xml,404
+https://wpp.careersitecloud.com/sitemap.xml,502
+https://careers.cbre.com/robots.txt,202
+https://joinus.saint-gobain.com/robots.txt,403
+https://bflcareers.peoplestrong.com/robots.txt,404
+https://jobs.johnsoncontrols.com,emptyxmls
+https://jobs.johnsoncontrols.com/sitemap.xml,404
+https://wpp.careersitecloud.com,emptyxmls
+https://bflcareers.peoplestrong.com/sitemap.xml,404
+https://jobs.michelin.in,emptyxmls
+https://wpp.careersitecloud.com/sitemap.xml,502
+https://jobs.michelin.in/sitemap.xml,404
+https://careers.cbre.com/robots.txt,202
+https://joinus.saint-gobain.com/robots.txt,403
+https://careers.aramco.com,emptyxmls
